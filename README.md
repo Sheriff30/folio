@@ -2,7 +2,7 @@
 
 A neighbourhood bookshop, online: a shelf of spines to pull from, a bag, a reading list, and orders you can follow.
 
-**Live:** https://LIVE
+**Live:** https://folio-seven-hazel-21.vercel.app
 
 ## What it does
 
